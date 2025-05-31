@@ -10,5 +10,3 @@ MMMLS
 DKMLKMLS
 MKMLMLKASO
 
-
-raja babu nuuu
